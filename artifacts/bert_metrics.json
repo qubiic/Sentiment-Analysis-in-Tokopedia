@@ -1,0 +1,29 @@
+{
+  "name": "IndoBERT (fine-tuned)",
+  "accuracy": 0.906,
+  "precision": 0.9059589877120675,
+  "recall": 0.906,
+  "f1": 0.9058862429576053,
+  "confusion_matrix": [
+    [
+      457,
+      16,
+      27
+    ],
+    [
+      9,
+      465,
+      26
+    ],
+    [
+      30,
+      33,
+      437
+    ]
+  ],
+  "labels": [
+    "positif",
+    "negatif",
+    "netral"
+  ]
+}

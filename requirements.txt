@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+Sastrawi
+joblib
+pyarrow
+streamlit
+matplotlib
+seaborn
+# IndoBERT (deep-learning model) — optional but used for the best-performing model
+torch
+transformers
+datasets
+accelerate
+sentencepiece

@@ -1,0 +1,83 @@
+{
+  "labels": [
+    "positif",
+    "negatif",
+    "netral"
+  ],
+  "n_train": 9405,
+  "n_test": 2352,
+  "n_total_balanced": 11757,
+  "naive_bayes": {
+    "name": "Naive Bayes",
+    "accuracy": 0.7457482993197279,
+    "precision": 0.7469595036918627,
+    "recall": 0.7457482993197279,
+    "f1": 0.744046970448535,
+    "confusion_matrix": [
+      [
+        581,
+        88,
+        115
+      ],
+      [
+        60,
+        658,
+        66
+      ],
+      [
+        109,
+        160,
+        515
+      ]
+    ]
+  },
+  "logistic_regression": {
+    "name": "Logistic Regression",
+    "accuracy": 0.7695578231292517,
+    "precision": 0.7702214421542024,
+    "recall": 0.7695578231292517,
+    "f1": 0.769131574901761,
+    "confusion_matrix": [
+      [
+        591,
+        69,
+        124
+      ],
+      [
+        63,
+        650,
+        71
+      ],
+      [
+        82,
+        133,
+        569
+      ]
+    ]
+  },
+  "svm": {
+    "name": "SVM (LinearSVC, calibrated)",
+    "accuracy": 0.7691326530612245,
+    "precision": 0.7688489593616489,
+    "recall": 0.7691326530612245,
+    "f1": 0.7687270586404861,
+    "confusion_matrix": [
+      [
+        600,
+        61,
+        123
+      ],
+      [
+        60,
+        645,
+        79
+      ],
+      [
+        101,
+        119,
+        564
+      ]
+    ]
+  },
+  "winner": "Logistic Regression"
+}

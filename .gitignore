@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.streamlit/
+.claude/
+# Empty training-checkpoint dir created by transformers Trainer
+artifacts/bert_ckpt/
+
+# NOTE: large data & model files (dataset CSV, labeled_reviews.csv, artifacts/,
+# *.pkl) are intentionally COMMITTED via Git LFS — see .gitattributes — so the
+# project is reproducible straight from the repo.
